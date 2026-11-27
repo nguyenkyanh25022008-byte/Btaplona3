@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>David House - Giới thiệu nhà nghỉ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="thanh-menu">
+      <h1>DAVID HOUSE</h1>
+      <nav>
+        <a href="#trang-chu">Trang chủ</a>
+        <a href="#gioi-thieu">Giới thiệu</a>
+        <a href="#hinh-anh">Hình ảnh</a>
+        <a href="#dat-phong">Đặt phòng</a>
+        <a href="#lien-he">Liên hệ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="trang-chu" class="banner">
+      <div class="banner-noi-dung">
+        <h2>Chào mừng đến với David House</h2>
+        <p>Không gian nghỉ ngơi ấm cúng, thoải mái và gần gũi.</p>
+        <a class="nut" href="#gioi-thieu">Khám phá ngay</a>
+      </div>
+    </section>
+
+    <section id="gioi-thieu" class="khung">
+      <h2>Giới thiệu về David House</h2>
+      <p>David House là nơi lưu trú có không gian gọn gàng, ấm cúng và dễ chịu. Phòng nghỉ được bố trí giường ngủ, cửa sổ đón ánh sáng tự nhiên và một góc bàn ghế nhỏ để thư giãn. Chúng tôi mong muốn mang đến cho khách hàng những phút giây nghỉ ngơi thoải mái.</p>
+      <div class="hai-cot">
+        <img src="images/phong-nghi.jpg" alt="Không gian phòng nghỉ David House">
+        <div>
+          <h3>Không gian phòng nghỉ</h3>
+          <p>Phòng có thiết kế nhẹ nhàng, màu sắc hài hòa, phù hợp cho những ai yêu thích sự yên tĩnh và tiện nghi cơ bản.</p>
+          <p>Khách có thể liên hệ trực tiếp để hỏi thông tin phòng và tình trạng phòng trống.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="hinh-anh" class="khung">
+      <h2>Hình ảnh David House</h2>
+      <div class="luoi-anh">
+        <figure><img src="images/mat-tien.jpg" alt="Mặt tiền David House"><figcaption>Mặt tiền</figcaption></figure>
+        <figure><img src="images/phong-nghi.jpg" alt="Phòng nghỉ"><figcaption>Phòng nghỉ</figcaption></figure>
+        <figure><img src="images/goc-thu-gian.jpg" alt="Góc bàn trà"><figcaption>Góc thư giãn</figcaption></figure>
+        <figure><img src="images/goc-cua-so.jpg" alt="Cây xanh bên cửa sổ"><figcaption>Không gian xanh</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="dat-phong" class="khung">
+      <h2>Thông tin đặt phòng</h2>
+      <p>Điền thông tin dưới đây để xem phần xác nhận minh họa. Để đặt phòng thực tế, vui lòng gọi điện trực tiếp.</p>
+      <form id="form-dat-phong">
+        <label for="ho-ten">Họ và tên</label>
+        <input id="ho-ten" type="text" placeholder="Nhập họ tên" required>
+        <label for="dien-thoai">Số điện thoại</label>
+        <input id="dien-thoai" type="tel" placeholder="Nhập số điện thoại" pattern="[0-9]{10,11}" title="Nhập 10 hoặc 11 chữ số" required>
+        <label for="ngay-den">Ngày nhận phòng</label>
+        <input id="ngay-den" type="date" required>
+        <label for="ngay-di">Ngày trả phòng</label>
+        <input id="ngay-di" type="date" required>
+        <button class="nut" type="submit">Kiểm tra thông tin</button>
+      </form>
+      <p id="thong-bao" role="status"></p>
+    </section>
+
+    <section id="lien-he" class="khung lien-he">
+      <h2>Liên hệ</h2>
+      <p><strong>Nhà nghỉ:</strong> David House</p>
+      <p><strong>Điện thoại:</strong> <a href="tel:0356832502">0356832502</a></p>
+      <p>Liên hệ qua điện thoại để được tư vấn thêm.</p>
+    </section>
+  </main>
+  <footer><p>© 2026 David House | Website giới thiệu - Bài thực hành HTML, CSS, JavaScript</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
